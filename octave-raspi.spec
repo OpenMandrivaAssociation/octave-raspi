@@ -3,11 +3,11 @@
 Summary:	GNU Octave toolkit for controlling a Raspberry Pi 
 Name:		octave-raspi
 Version:	0.0.3
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Sciences/Mathematics
 #Url:		https://packages.octave.org/raspi/
-Url:		https://sourceforge.net/projects/octave-raspberrypi
+Url:		https://sourceforge.net/projects/octave-raspberrypi/
 Source0:	https://downloads.sourceforge.net/project/octave-raspberrypi/v%{version}/raspi-%{version}.tar.gz
 
 BuildRequires:  octave-devel >= 4.4.0
